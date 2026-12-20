@@ -1,0 +1,8 @@
+.env
+.terraformrc
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+/terraform-provider-jetkvm
+/bin/
